@@ -1,12 +1,3 @@
-# Smart Golf Cart — Low-Speed Autonomous Vehicle System (Jetson Orin NX)
-
-**Overview (English):** Full-stack autonomous golf cart system taken from bare chassis to pre-mass-production on **NVIDIA Jetson Orin NX** in 3 months (4-engineer robotics team):
-- **Perception & Following:** TensorRT FP16 human pose tracking & gesture control (`15 FPS` real-time inference, `95%+` target retention).
-- **Localization & Navigation:** Multi-sensor GPS + IMU Extended Kalman Filter (EKF) fused with `ROS2` / `Nav2` path planning.
-- **Active Safety:** Dual-layer 3D LiDAR + RGB-D obstacle detection with `<200ms` emergency braking response, paired with an onboard `webapp` control & telemetry console.
-
----
-
 # Smart Golf Cart — 智能高尔夫球车
 
 > ROS2 Humble | Jetson Orin NX | GPS-PID 导航 | YOLO 跟随 | v8.3.0
